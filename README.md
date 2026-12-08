@@ -1,56 +1,57 @@
-# Hi there, I'm Sriteja 
+# Hi, I'm Sriteja
 
-I'm a 2nd year B.Tech student specializing in **Artificial Intelligence & Data Science**.
+### B.Tech Student | AI & Data Science | Aspiring Data Analyst, Full Stack Developer & UI/UX Designer
 
-I’m interested in **Data Science, Python, problem-solving, and building things that actually work**.
+I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, passionate about technology, problem-solving, data-driven solutions, and creating meaningful digital experiences.
 
-Currently, I'm strengthening my foundations in **Python, DSA, SQL, Git & GitHub, and Data Analysis** through hands-on projects and continuous learning.
+My technical interests span **Python, Java, SQL, Data Analytics, Full Stack Development, and UI/UX Design**. I also work with **Figma** to explore interface design and create user-focused digital experiences.
 
-I believe the best way to learn is to **build, break, fix, and build again.** 🚀
-
----
-
-## Projects Worth a Look
-
-### 🐍 Student Management System
-A Python-based project for managing student records while practicing real-world programming concepts.
-
-### 🌦️ Weather App
-A simple application that works with weather data and focuses on APIs and presenting useful information.
-
-### 💰 Expense Tracker
-A Python project for recording, managing, and analyzing expenses using CSV data.
-
-### 🔐 Password Generator
-A Python utility for generating secure random passwords while practicing programming fundamentals.
+I enjoy combining analytical thinking, development, and creativity to turn ideas into practical solutions.
 
 ---
 
-## Stack
+### Technical Skills
 
-**Python** · **SQL / MySQL** · **HTML/CSS** · **Git & GitHub** · **DSA** · **Data Analysis** **java**
-
----
-
-## Right Now
-
-- 🔭 Building projects to strengthen my Python & Data Science foundations
-- 🧠 Practicing Data Structures & Algorithms
-- 📊 Learning Data Analysis and working with real-world datasets
-- 🗄️ Improving my SQL & database skills
-- 🚀 Looking for **internship opportunities**
-- 🤝 Open to collaborating on interesting projectss
+- **Programming Languages:** Python, Java
+- **Databases:** SQL, MySQL
+- **Web Technologies:** HTML, CSS
+- **Data & Analytics:** Data Analysis, Data Visualization
+- **Computer Science:** Data Structures & Algorithms, Object-Oriented Programming
+- **UI/UX Design:** Figma, User Interface Design
+- **Tools:** Git, GitHub, VS Code, Figma
 
 ---
 
-## My Goal 🎯
+### Areas of Interest
 
-I don't want to just collect certificates or learn technologies for the sake of it.
-
-I'm focused on **building strong fundamentals, creating meaningful projects, solving real-world problems, and continuously improving as a developer.**
+- Data Analytics & Data Science
+- Full Stack Development
+- UI/UX Design
+- Software Development
+- Problem-Solving & Algorithms
 
 ---
 
+### Current Focus
 
+- Applying programming and problem-solving skills to practical challenges.
+- Exploring data analysis and visualization techniques.
+- Developing functional and user-friendly applications.
+- Exploring UI/UX principles and interface design.
+- Improving technical, analytical, and creative problem-solving skills.
 
+---
 
+### Career Objective
+
+Seeking **internship opportunities** where I can apply my technical and creative skills, contribute to real-world projects, collaborate with professionals, and gain valuable industry experience.
+
+Interested in opportunities across **Software Development, Data Analytics, Full Stack Development, and UI/UX Design**.
+
+---
+
+### Connect With Me
+
+Open to professional networking, internship opportunities, and meaningful collaborations.
+
+**Think. Design. Develop. Improve.**
