@@ -1,57 +1,65 @@
-# Hi, I'm Sriteja
+# Hi, I'm Sriteja 👋
 
-### B.Tech Student | AI & Data Science | Aspiring Data Analyst, Full Stack Developer & UI/UX Designer
+### AI & Data Science Undergraduate | Data Analytics | Full Stack Development | UI/UX Design
 
-I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, passionate about technology, problem-solving, data-driven solutions, and creating meaningful digital experiences.
+I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, with an interest in building technology-driven solutions through programming, data, and design.
 
-My technical interests span **Python, Java, SQL, Data Analytics, Full Stack Development, and UI/UX Design**. I also work with **Figma** to explore interface design and create user-focused digital experiences.
+I have a foundation in **Python, Java, SQL, Data Structures & Algorithms, and Web Technologies**, along with experience exploring UI/UX design using Figma.
 
-I enjoy combining analytical thinking, development, and creativity to turn ideas into practical solutions.
+My interests lie at the intersection of **Data Analytics, Software Development, and User Experience** — understanding problems, working with data, and building functional, user-focused solutions.
 
----
-
-### Technical Skills
-
-- **Programming Languages:** Python, Java
-- **Databases:** SQL, MySQL
-- **Web Technologies:** HTML, CSS
-- **Data & Analytics:** Data Analysis, Data Visualization
-- **Computer Science:** Data Structures & Algorithms, Object-Oriented Programming
-- **UI/UX Design:** Figma, User Interface Design
-- **Tools:** Git, GitHub, VS Code, Figma
+I'm focused on applying my technical knowledge through practical projects, continuous skill development, and real-world problem-solving.
 
 ---
 
-### Areas of Interest
+## Technical Skills
 
-- Data Analytics & Data Science
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java |
+| Databases | SQL, MySQL |
+| Web Technologies | HTML, CSS |
+| Data & Analytics | Data Analysis, Data Visualization |
+| Computer Science | DSA, OOP |
+| UI/UX Design | Figma |
+| Developer Tools | Git, GitHub, VS Code |
+
+---
+
+## Areas of Interest
+
+- **Data Analytics:** Data exploration, analysis, visualization, and extracting meaningful insights.
+- **Full Stack Development:** Building functional web applications and understanding application development.
+- **UI/UX Design:** Designing intuitive interfaces and creating user-focused digital experiences.
+
+---
+
+## Current Focus
+
+- Applying programming concepts to practical development challenges.
+- Strengthening problem-solving and algorithmic skills.
+- Working with databases and real-world datasets.
+- Developing web development skills.
+- Exploring user interface design and usability.
+- Building a stronger technical and design portfolio.
+
+---
+
+## Career Opportunities
+
+Actively seeking **internship opportunities** where I can apply my technical knowledge, contribute to development teams, work on practical challenges, and gain industry experience.
+
+Interested in opportunities across:
+
+- Data Analytics
+- Software Development
+- Python Development
 - Full Stack Development
 - UI/UX Design
-- Software Development
-- Problem-Solving & Algorithms
 
 ---
 
-### Current Focus
+## Let's Connect
 
-- Applying programming and problem-solving skills to practical challenges.
-- Exploring data analysis and visualization techniques.
-- Developing functional and user-friendly applications.
-- Exploring UI/UX principles and interface design.
-- Improving technical, analytical, and creative problem-solving skills.
+I'm open to professional networking, technical collaborations, design discussions, and internship opportunities.
 
----
-
-### Career Objective
-
-Seeking **internship opportunities** where I can apply my technical and creative skills, contribute to real-world projects, collaborate with professionals, and gain valuable industry experience.
-
-Interested in opportunities across **Software Development, Data Analytics, Full Stack Development, and UI/UX Design**.
-
----
-
-### Connect With Me
-
-Open to professional networking, internship opportunities, and meaningful collaborations.
-
-**Think. Design. Develop. Improve.**
