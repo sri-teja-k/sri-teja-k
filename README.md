@@ -1,69 +1,42 @@
 # Hi, I'm Sriteja 👋
+**I build full-stack web apps and dig insights out of data.**
 
-### AI & Data Science Undergraduate | Data Analytics | Full Stack Development | UI/UX Design
-
-I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, interested in building technology-driven solutions through programming, data, and design.
-
-My technical foundation includes **Python, Java, SQL, MySQL, Data Structures & Algorithms, and Web Technologies**, along with experience in UI/UX design using Figma.
-
-I enjoy combining analytical thinking, software development, and creativity to build practical and user-focused solutions.
+Second-year B.Tech student in Artificial Intelligence & Data Science · Hyderabad, India · Open to Data Analytics and Software Development internships.
 
 ---
 
-## Technical Skills
+## 🚀 Featured Project
 
-- **Programming:** Python, Java
-- **Databases:** SQL, MySQL
-- **Web Technologies:** HTML, CSS
-- **Data & Analytics:** Data Analysis, Data Visualization
-- **Computer Science:** Data Structures & Algorithms, OOP
-- **UI/UX Design:** Figma, Interface Design
-- **Tools:** Git, GitHub, VS Code
+### 🏥 Hospital Appointment Management System
+**React · TypeScript · Tailwind CSS · Supabase**
 
----
+A full-stack web application for hospital appointment bookings, doctor schedules, and administrative workflows.
 
-## Projects
+- Wrote a Product Requirements Document before development to define roles, features, and workflows
+- Built a type-safe React + TypeScript frontend styled with Tailwind CSS
+- Used Supabase for database management and backend services
 
-- Hospital Appointment Management System
-- Dice Rolling Simulator
-- To-Do List
-- Password Generator
-- Guess Me If You Can
-- Student Management System
-- Weather App
-- Expense Tracker
+📂 [Source Code](https://github.com/sri-teja-k/HOSPITAL-APOINTMENT-MANAGMENT-SYSTEM) · 📄 [Product Requirements Document](https://github.com/sri-teja-k/HOSPITAL-APOINTMENT-MANAGMENT-SYSTEM/blob/main/01_PRD.md)
 
 ---
 
-## Areas of Interest
+## 🛠️ Skills
 
-- Data Analytics & Data Science
-- Full Stack Development
-- UI/UX Design
-- Software Development
-- Problem-Solving & Algorithms
+- **Languages:** Python · Java · TypeScript · SQL
+- **Web Development:** React · Vite · Tailwind CSS · HTML · CSS
+- **Databases & Backend:** Supabase · MySQL
+- **Data & Visualization:** Excel · NumPy · Matplotlib
+- **Tools & Design:** Git · GitHub · Figma
 
----
-
-## Current Focus
-
-- Applying programming concepts to practical challenges.
-- Strengthening problem-solving and algorithmic skills.
-- Exploring data analysis and visualization.
-- Developing functional and user-friendly applications.
-- Improving software development and design skills.
+**Currently learning:** Pandas · Advanced SQL · Power BI · Node.js · Data Structures & Algorithms
 
 ---
 
-## Career Opportunities
-
-Seeking **internship opportunities** where I can apply my technical knowledge, contribute to real-world projects, collaborate with professionals, and gain industry experience.
-
-Interested in opportunities across Data Analytics, Software Development, Python Development, Full Stack Development, and UI/UX Design.
+## 🎯 Career Goals
+Looking for a Data Analytics or Software Development internship where I can work on real problems, ship features, and turn data into decisions.
 
 ---
 
-## Connect With Me
+## 📫 Contact
 
-Open to professional networking, technical collaborations, and internship opportunities.
-
+[GitHub](https://github.com/sri-teja-k) · [LinkedIn](https://www.linkedin.com/in/sriteja-kasarla-542550404/) · [Email](mailto:sritejakasarla@gmail.com)
