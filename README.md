@@ -33,7 +33,7 @@ A full-stack web application for hospital appointment bookings, doctor schedules
 ---
 
 ## 🎯 Career Goals
-Looking for a Data Analytics or Software Development internship where I can work on real problems, ship features, and turn data into decisions.
+Seeking a Data Analytics or Software Development internship where I can work on real problems, ship features, and turn data into decisions.
 
 ---
 
