@@ -2,64 +2,68 @@
 
 ### AI & Data Science Undergraduate | Data Analytics | Full Stack Development | UI/UX Design
 
-I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, with an interest in building technology-driven solutions through programming, data, and design.
+I'm a second-year B.Tech student specializing in **Artificial Intelligence & Data Science**, interested in building technology-driven solutions through programming, data, and design.
 
-I have a foundation in **Python, Java, SQL, Data Structures & Algorithms, and Web Technologies**, along with experience exploring UI/UX design using Figma.
+My technical foundation includes **Python, Java, SQL, MySQL, Data Structures & Algorithms, and Web Technologies**, along with experience in UI/UX design using Figma.
 
-My interests lie at the intersection of **Data Analytics, Software Development, and User Experience** — understanding problems, working with data, and building functional, user-focused solutions.
-
-I'm focused on applying my technical knowledge through practical projects, continuous skill development, and real-world problem-solving.
+I enjoy combining analytical thinking, software development, and creativity to build practical and user-focused solutions.
 
 ---
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, Java |
-| Databases | SQL, MySQL |
-| Web Technologies | HTML, CSS |
-| Data & Analytics | Data Analysis, Data Visualization |
-| Computer Science | DSA, OOP |
-| UI/UX Design | Figma |
-| Developer Tools | Git, GitHub, VS Code |
+- **Programming:** Python, Java
+- **Databases:** SQL, MySQL
+- **Web Technologies:** HTML, CSS
+- **Data & Analytics:** Data Analysis, Data Visualization
+- **Computer Science:** Data Structures & Algorithms, OOP
+- **UI/UX Design:** Figma, Interface Design
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## Projects
+
+- Hospital Appointment Management System
+- Dice Rolling Simulator
+- To-Do List
+- Password Generator
+- Guess Me If You Can
+- Student Management System
+- Weather App
+- Expense Tracker
 
 ---
 
 ## Areas of Interest
 
-- **Data Analytics:** Data exploration, analysis, visualization, and extracting meaningful insights.
-- **Full Stack Development:** Building functional web applications and understanding application development.
-- **UI/UX Design:** Designing intuitive interfaces and creating user-focused digital experiences.
+- Data Analytics & Data Science
+- Full Stack Development
+- UI/UX Design
+- Software Development
+- Problem-Solving & Algorithms
 
 ---
 
 ## Current Focus
 
-- Applying programming concepts to practical development challenges.
+- Applying programming concepts to practical challenges.
 - Strengthening problem-solving and algorithmic skills.
-- Working with databases and real-world datasets.
-- Developing web development skills.
-- Exploring user interface design and usability.
-- Building a stronger technical and design portfolio.
+- Exploring data analysis and visualization.
+- Developing functional and user-friendly applications.
+- Improving software development and design skills.
 
 ---
 
 ## Career Opportunities
 
-Actively seeking **internship opportunities** where I can apply my technical knowledge, contribute to development teams, work on practical challenges, and gain industry experience.
+Seeking **internship opportunities** where I can apply my technical knowledge, contribute to real-world projects, collaborate with professionals, and gain industry experience.
 
-Interested in opportunities across:
-
-- Data Analytics
-- Software Development
-- Python Development
-- Full Stack Development
-- UI/UX Design
+Interested in opportunities across Data Analytics, Software Development, Python Development, Full Stack Development, and UI/UX Design.
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-I'm open to professional networking, technical collaborations, design discussions, and internship opportunities.
+Open to professional networking, technical collaborations, and internship opportunities.
 
